@@ -1,0 +1,1 @@
+{"description":"Lab project: zero-dependency background job queue with worker pool, retries, DLQ, idempotency, scheduling, persistence and metrics. Synthetic demo data.","engines":{"node":">=18"},"license":"UNLICENSED","main":"src/server.js","name":"job-queue-worker-lab","private":true,"scripts":{"start":"node src/server.js","test":"node test/run-tests.js"},"version":"1.0.0"}
